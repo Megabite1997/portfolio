@@ -45,7 +45,13 @@ export const skillGroups: SkillGroup[] = [
   {
     title: "Frontend",
     accent: "var(--accent)",
-    skills: ["React.js", "Next.js 15", "TypeScript", "Tailwind CSS", "Micro-frontends"],
+    skills: [
+      "React.js",
+      "Next.js 15",
+      "TypeScript",
+      "Tailwind CSS",
+      "Micro-frontends",
+    ],
   },
   {
     title: "Backend",
@@ -134,7 +140,7 @@ export const experiences: Experience[] = [
   {
     company: "Muang Thai Life Assurance",
     role: "Frontend Developer",
-    period: "Jun 2023 – Dec 2024",
+    period: "Jun 2023 – Apr 2025",
     featured: true,
     problem:
       "A large insurer needed an internal health-claims management tool that multiple teams could develop and deploy independently.",
@@ -173,7 +179,8 @@ export const experiences: Experience[] = [
       "Developed TypeScript backend services with KoaJS using structured routing, middleware, and module separation — patterns directly applicable to NestJS.",
       "Implemented features for managing customer blood-test results and displaying doctor / clinic details.",
     ],
-    impact: "Shipped medical-data features on a live health platform as a startup full-stack developer.",
+    impact:
+      "Shipped medical-data features on a live health platform as a startup full-stack developer.",
     stack: ["React", "TypeScript", "KoaJS", "NestJS", "MongoDB"],
   },
 ];
