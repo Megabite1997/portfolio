@@ -24,6 +24,7 @@ export const metadata: Metadata = {
   description,
   keywords: [
     "Tada Chaipanya",
+    "Senior Software Engineer",
     "Full-Stack Developer",
     "React",
     "Next.js",

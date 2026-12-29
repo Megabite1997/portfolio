@@ -4,7 +4,7 @@
 export const profile = {
   name: "Tada Chaipanya",
   firstName: "Tada",
-  role: "Full-Stack Developer",
+  role: "Senior Software Engineer",
   tagline: "React / Next.js · Go · AWS",
   punch:
     "I build fast, secure web products end-to-end — from polished Next.js front ends to real-time Go services and hardened AWS infrastructure.",
@@ -14,9 +14,9 @@ export const profile = {
   website: "https://tadachaipanya.com",
   available: true,
   availableText: "Open to new opportunities",
-  yearsExperience: "4+",
+  yearsExperience: "5+",
   summary:
-    "Software Engineer with 4+ years of experience building web applications with React and Next.js. Experienced in backend development with Go and cloud infrastructure on AWS (CloudFront, ECR, Lightsail). I care about performance, security, and shipping systems that scale.",
+    "Software Engineer with 5+ years of experience building web applications with React and Next.js. Experienced in backend development with Go and cloud infrastructure on AWS (CloudFront, ECR, Lightsail). I care about performance, security, and shipping systems that scale.",
 } as const;
 
 export const socials = [
@@ -30,8 +30,8 @@ export const socials = [
 ] as const;
 
 export const stats = [
-  { value: "4+", label: "Years building for production" },
-  { value: "5", label: "Companies shipped for" },
+  { value: "5+", label: "Years building for production" },
+  { value: "6", label: "Companies shipped for" },
   { value: "Global", label: "Scale — multi-hotel, multi-region" },
 ] as const;
 
@@ -101,17 +101,38 @@ export type Experience = {
 
 export const experiences: Experience[] = [
   {
-    company: "Synergy Global Network",
-    context: "for MBK Group",
-    role: "Full-Stack Developer",
-    period: "Apr 2026 – Present",
+    company: "Claris",
+    context: "contract",
+    role: "Senior Software Engineer",
+    period: "Nov 2026 – Present",
     current: true,
+    featured: true,
+    problem:
+      "Organizations running many projects need one place to connect strategy to execution — and a consistent way to approve, classify, and follow that work.",
+    built: [
+      "Developing Worke, a multi-tenant strategy execution platform, using React, TypeScript, GraphQL, Prisma, and PostgreSQL.",
+      "Designed and built a Stage-Gate project approval workflow across front end and API, covering benefits, costs, KPIs, risks, and role-based approvals.",
+      "Built Dimension Management, letting admins classify portfolios and projects with unlimited-level hierarchies and filters.",
+      "Wrote database migrations and GraphQL integration tests for the new features.",
+      "Prototyped new navigation and portfolio dashboards, refining them with direct feedback from the CEO.",
+    ],
+    impact:
+      "Brings gated project approvals and flexible portfolio classification into one multi-tenant platform.",
+    stack: ["React", "TypeScript", "GraphQL", "Prisma", "PostgreSQL"],
+  },
+  {
+    company: "Synergy Global Network",
+    context: "for MBK Group · contract",
+    role: "Senior Full-Stack Developer",
+    period: "Apr 2026 – Sep 2026",
     featured: true,
     problem:
       "MBK Group's internal Legal Management platform was locked into the Mendix low-code platform — hard to extend, costly to license, and limited in performance.",
     built: [
       "Migrated the Legal Management (LM) app from Mendix to a custom Next.js + Golang solution.",
       "Owned both the front-end rebuild and the Go backend services.",
+      "Redesigned and improved the UI/UX in the absence of a dedicated designer, enhancing usability and visual consistency across the application.",
+      "Acted as a Business Analyst — analyzing user workflows and creating wireframes to bridge the gap between outdated documentation and the actual production UI.",
       "Mentored an intern developer — assigning tasks, giving guidance, and onboarding them to the LM project.",
     ],
     impact:
@@ -120,7 +141,7 @@ export const experiences: Experience[] = [
   },
   {
     company: "3i Infotech",
-    context: "onsite at Minor Hotels",
+    context: "onsite at Minor Hotels · contract",
     role: "Full-Stack Developer",
     period: "May 2025 – Mar 2026",
     featured: true,

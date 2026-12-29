@@ -3,7 +3,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { profile, education, languages } from "@/lib/data";
 import { MapPinIcon } from "@/components/ui/icons";
 
-const orgs = ["Minor Hotels", "MBK Group", "Muang Thai Life", "3i Infotech"];
+const orgs = ["Claris", "Minor Hotels", "MBK Group", "Muang Thai Life", "3i Infotech"];
 
 export function About() {
   return (

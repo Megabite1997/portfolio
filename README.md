@@ -9,7 +9,7 @@ Built to double as a code sample: the site itself is the proof of skill.
   local simulation when the realtime service is offline (the demo never looks broken).
 - **Interactive AWS architecture diagram** — the CloudFront + WAF + Go security setup
   built for Minor Hotels' Smart FrontDesk.
-- **Scroll-driven career timeline** — five roles as Problem → Built → Impact case studies.
+- **Scroll-driven career timeline** — six roles as Problem → Built → Impact case studies.
 - Next.js 16 (App Router) · TypeScript · Tailwind CSS v4 · Motion · 100-Lighthouse target.
 
 ## Stack

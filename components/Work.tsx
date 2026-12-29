@@ -23,7 +23,7 @@ export function Work() {
       id="work"
       eyebrow="Experience"
       title="Case studies, not job descriptions"
-      intro="Five roles, four years — each framed as the problem I faced, what I built, and the impact it had."
+      intro="Six roles, 5+ years — each framed as the problem I faced, what I built, and the impact it had."
     >
       <div ref={railRef} className="relative">
         {/* timeline rail */}
